@@ -32,6 +32,7 @@ Acredito que o futuro do desenvolvimento reside na sinergia entre o raciocínio 
 1. **[RAG Chatbot API](https://github.com/luccamasini-AI/rag-chatbot)**: API orquestradora de Retrieval-Augmented Generation (RAG) com arquitetura de microsserviços, FastAPI, Qdrant e OpenAI. Inclui CI/CD, Docker e testes automatizados.
 2. **[Pneumonia Detection VAE](https://github.com/luccamasini-AI/pneumonia-detection-vae)**: Plataforma de triagem médica ao vivo com VAE treinado no PneumoniaMNIST. Inclui Heatmaps interativos, Human-in-the-Loop e detecção de Model Drift.
 3. **[Sistema Preditivo de Monitoramento de Cargas](https://github.com/luccamasini-AI/Sistema-Preditivo-de-Monitoramento-de-Cargas)**: Sistema ensemble (LSTM + LightGBM) com 47.192 registros reais do DATATRAN para prevenção de roubos de carga.
+4. **[Spatial Climate Monitoring](https://github.com/luccamasini-AI/spatial-climate-monitoring)**: Dashboard inteligente ao vivo para monitoramento climático em tempo real via API Open-Meteo. Arquitetura modular em 5 camadas (Clean Code, SOLID), testes pytest e Human-in-the-Loop para emissão de alertas.
 
 ---
 
